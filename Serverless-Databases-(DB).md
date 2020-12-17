@@ -6,13 +6,13 @@ Please note, because they are SaaS, they come with costs which need to be factor
 
 
 ## Fauna
-https://fauna.com/
+[Fauna](https://fauna.com/)
 
 ## 8Base
-https://www.8base.com/
+[8Base](https://www.8base.com/)
 
 ## MongoDB
-https://www.mongodb.com/
+[MongoDB](https://www.mongodb.com/)
 
 ## Firestore / Firebase
-https://firebase.google.com/
+[Firebase](https://firebase.google.com/)
