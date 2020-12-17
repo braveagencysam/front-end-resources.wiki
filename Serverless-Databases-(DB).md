@@ -5,14 +5,14 @@ Here are some of the most interesting I've found.
 Please note, because they are SaaS, they come with costs which need to be factored in.
 
 
-Fauna
+## Fauna
 https://fauna.com/
 
-8Base
+## 8Base
 https://www.8base.com/
 
-MongoDB
+## MongoDB
 https://www.mongodb.com/
 
-Firestore / Firebase
+## Firestore / Firebase
 https://firebase.google.com/
