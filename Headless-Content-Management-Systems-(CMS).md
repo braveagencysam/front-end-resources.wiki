@@ -1,9 +1,9 @@
 Headless CMSs.
-* Prismic
-* Sanity
-* GraphCMS
-* ButterCMS
-* StoryBlok
-* Contentful
 
-### Prismic
+## Prismic
+## Sanity
+## GraphCMS
+## ButterCMS
+## StoryBlok
+## Contentful
+
